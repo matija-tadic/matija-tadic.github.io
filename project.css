@@ -1,0 +1,64 @@
+
+/* ================= PROJECT HEADER ================= */
+
+.project-header {
+    background-color: #D5E2DC;
+    padding: 60px 0;
+}
+
+
+/* Back to projects link */
+
+.back-link {
+    display: inline-block;
+    color: #52645B;
+    text-decoration: none;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.back-link:hover {
+    color: #18332F;
+    text-decoration: underline;
+}
+
+
+/* Project category */
+
+.project-subtitle {
+    color: #52645B;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+
+/* Project title */
+
+.project-header h1 {
+    color: #18332F;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    max-width: 1000px;
+    margin-bottom: 20px;
+}
+
+
+/* Project introduction */
+
+.project-intro {
+    color: #52645B;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    max-width: 850px;
+    margin-bottom: 25px;
+}
+
+
+/* Project header skill tags */
+
+.project-header .skill-tag {
+    background-color: #F2F5F1;
+    color: #18332F;
+}
