@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -112,20 +111,79 @@
                         Explore my projects
                     </a>
 
-                    <a href="documents/resume.pdf"
-                    class="btn btn-outline-primary mb-2"
-                    target="_blank">
+                    <a href="Resume-Matija Tadic.pdf"
+                       class="btn btn-outline-primary mb-2"
+                       target="_blank">
                         View resume
                     </a>
 
                 </div>
 
-                <!-- Right column: Photograph -->
+                <!-- Right column: Photo carousel -->
                 <div class="col-lg-5">
 
-                    <img src="h1pic.jpeg"
-                        class="img-fluid hero-image"
-                        alt="Matija Tadic">
+                    <div id="heroCarousel"
+                         class="carousel slide carousel-fade"
+                         data-bs-ride="carousel"
+                         data-bs-interval="6000">
+
+                        <!-- Carousel photographs -->
+                        <div class="carousel-inner">
+
+                            <!-- Photograph 1 -->
+                            <div class="carousel-item active">
+                                <img src="photo1.jpg"
+                                     class="img-fluid hero-image"
+                                     alt="Photo 1">
+                            </div>
+
+                            <!-- Photograph 2 -->
+                            <div class="carousel-item">
+                                <img src="photo2.jpg"
+                                     class="img-fluid hero-image"
+                                     alt="Photo 2">
+                            </div>
+
+                            <!-- Photograph 3 -->
+                            <div class="carousel-item">
+                                <img src="photo3.jpg"
+                                     class="img-fluid hero-image"
+                                     alt="Photo 3">
+                            </div>
+
+                        </div>
+
+                        <!-- Previous photograph arrow -->
+                        <button class="carousel-control-prev"
+                                type="button"
+                                data-bs-target="#heroCarousel"
+                                data-bs-slide="prev">
+
+                            <span class="carousel-control-prev-icon"
+                                  aria-hidden="true"></span>
+
+                            <span class="visually-hidden">
+                                Previous
+                            </span>
+
+                        </button>
+
+                        <!-- Next photograph arrow -->
+                        <button class="carousel-control-next"
+                                type="button"
+                                data-bs-target="#heroCarousel"
+                                data-bs-slide="next">
+
+                            <span class="carousel-control-next-icon"
+                                  aria-hidden="true"></span>
+
+                            <span class="visually-hidden">
+                                Next
+                            </span>
+
+                        </button>
+
+                    </div>
 
                 </div>
 
@@ -196,47 +254,50 @@
 
                 <!-- PROJECT 2: Tree Equity -->
 
-                <div class="col">
+<div class="col">
 
-                    <div class="card h-100 project-card">
+    <div class="card h-100 project-card">
 
-                        <img src="images/tree-equity.jpg"
-                             class="card-img-top"
-                             alt="Urban tree equity mapping">
+        <!-- Clickable project image -->
+        <a href="tree_equity.html">
+            <img src="tree density/layout1.jpg"
+                 class="card-img-top"
+                 alt="Tree Equity Mapping in Kamloops, BC">
+        </a>
 
-                        <div class="card-body">
+        <div class="card-body">
 
-                            <p class="project-category">
-                                ACADEMIC PROJECT
-                            </p>
+            <p class="project-category">
+                UNDERGRADUATE RESEARCH
+            </p>
 
-                            <h5 class="card-title">
-                                Urban Tree Equity
-                            </h5>
+            <h5 class="card-title">
+                <a href="tree_equity.html"
+                   class="text-decoration-none text-reset">
+                    Urban Tree Equity Mapping
+                </a>
+            </h5>
 
-                            <p class="card-text">
-                                Analysis of urban tree distribution and
-                                its relationship with socioeconomic
-                                characteristics in Kamloops, BC.
-                            </p>
+            <p class="card-text">
+                Spatial analysis of urban tree canopy distribution
+                and its relationship with socioeconomic
+                characteristics in Kamloops, BC, using LiDAR
+                and census data.
+            </p>
 
-                            <p class="project-skills">
-                                LiDAR · Spatial Analysis · Statistics
-                            </p>
+            <p class="project-skills">
+                ArcGIS Pro · LiDAR · Spatial Analysis · R
+            </p>
 
-                            <a href="#" class="project-link">
-                                View project &rarr;
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
+            <a href="tree_equity.html" class="project-link">
+                View project &rarr;
+            </a>
 
         </div>
+
+    </div>
+
+</div>
 
     </section>
 
@@ -266,7 +327,6 @@
                         at Thompson Rivers University, where I assisted students in developing practical skills in ArcGIS Pro.
                         In January 2027, I will be joining the City of Port Moody as a GIS Practicum Student, further developing
                         my skills in municipal GIS.
-                        
                     </p>
 
                     <h4 class="mt-4">Technical Skills</h4>
@@ -291,7 +351,8 @@
             </div>
 
         </div>
-
+                    </div>
+                </div>
     </section>
 
 
