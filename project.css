@@ -62,3 +62,40 @@
     background-color: #F2F5F1;
     color: #18332F;
 }
+
+/* ================= STORYMAP SECTION ================= */
+
+.storymap-section h2 {
+    padding-top: 30px;
+}
+
+/* ================= RESEARCH DOCUMENTS ================= */
+
+.research-documents {
+    background-color: #F9F7F2;
+    padding: 40px 0;
+}
+
+.research-documents h2 {
+    color: #18332F;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.research-btn {
+    display: inline-block;
+    background-color: #18332F;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    transition: background-color 0.3s;
+}
+
+.research-btn:hover {
+    background-color: #52645B;
+    color: white;
+}

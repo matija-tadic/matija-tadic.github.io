@@ -89,3 +89,20 @@ a { text-decoration: none; }
     .project-card .card-img-top { height: 200px; }
     .footer-links a { display: inline-block; margin: 5px 10px; }
 }
+
+.image-credit {
+    font-size: 0.7rem;
+    color: #52645B;
+    text-align: right;
+    padding: 4px 10px;
+    margin-bottom: 0;
+}
+
+.image-credit a {
+    color: #52645B;
+    text-decoration: none;
+}
+
+.image-credit a:hover {
+    text-decoration: underline;
+}
